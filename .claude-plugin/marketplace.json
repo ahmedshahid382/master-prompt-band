@@ -1,0 +1,5 @@
+{
+  "name": "master-prompt-band",
+  "owner": { "name": "ahmedshahid382" },
+  "plugins": [{ "name": "master-prompt-band", "source": "./" }]
+}

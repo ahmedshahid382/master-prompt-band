@@ -1,0 +1,1 @@
+{ "name": "master-prompt-band", "version": "0.1.0", "description": "A row above the prompt showing context, usage limits and cache as rings, with Master prompt and Compact buttons.", "license": "MIT", "types": "./types/index.d.ts" }
